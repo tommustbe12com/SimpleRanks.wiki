@@ -10,4 +10,4 @@ Using commands is essential for using SimpleRanks. The commands are listed below
 - /rank importanttext <rank> <true|false>
 - /rank bracketcolor <rank> <&color>
 
-All of the commands can be found at their corresponding Wiki Pages:
+All of the commands can be found with more information at their corresponding Wiki Pages:
